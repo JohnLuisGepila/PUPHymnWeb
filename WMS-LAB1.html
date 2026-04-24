@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PUP Hymn</title>
+  <link rel="stylesheet" href="WMS-LAB1.css">
+</head>
+
+<body>
+
+
+  <div class="header">
+    <img src="PUPlogo.png" class="logo" alt="PUP Logo">
+    <div class="header-text">
+      <h1>POLYTECHNIC UNIVERSITY OF THE PHILIPPINES</h1>
+      <p>Sta. Mesa, Manila &bull; Itinatag noong 1904</p>
+    </div>
+  </div>
+
+
+  <div class="img_and_lyrics">
+
+
+    <div class="left_side">
+
+      <div class="pup_lyrics">
+        <h2>PUP HYMN</h2>
+        <div class="lyrics-scroll" id="lyrics">
+          <p data-time="13">Sintang Paaralan</p>
+          <p data-time="15">Tanglaw ka ng bayan</p>
+          <p data-time="19">Pandayan ng isip ng kabataan</p>
+          <p data-time="24">Kami ay dumating nang salat sa yaman</p>
+          <p data-time="30">Hanap na dunong ay iyong alay</p>
+          <p data-time="35">Ang layunin mong makatao</p>
+          <p data-time="42">Dinarangal ang Pilipino</p>
+          <p data-time="48">Ang iyong aral, diwa, adhikang taglay</p>
+          <p data-time="53">PUP, aming gabay</p>
+          <p data-time="57">Paaralang dakila, PUP pinagpala</p>
+          <p data-time="69">Gagamitin ang karunungan</p>
+          <p data-time="75">Mula sa iyo, para sa bayan</p>
+          <p data-time="81">Ang iyong aral, diwa adhikang taglay</p>
+          <p data-time="87">PUP, aming gabay</p>
+          <p data-time="89">Paaralang dakila</p>
+          <p data-time="96">PUP, inang bayan</p>
+        </div>
+      </div>
+
+
+      <div class="audio-player">
+        <button id="playBtn">&#9654;</button>
+        <input type="range" id="progress" value="0" min="0" max="100" step="0.1">
+        <button id="muteBtn">&#127911;</button>
+        <input type="range" id="volume" min="0" max="1" step="0.01" value="1">
+        <div class="time-display">
+          <span id="currentTime">0:00</span> /
+          <span id="duration">0:00</span>
+        </div>
+      </div>
+
+      <audio id="audio" src="PUPHymn.mp3"></audio>
+
+    </div>
+
+
+    <div class="right-section">
+    
+        <a href="https://www.pup.edu.ph/" target="_blank" title="PUP Website">
+          <img src="PUPLogo.png" class="card-img logo-card" alt="PUP Logo">
+        </a>
+        
+      <img src="PUPBG.jpg"   class="card-img" alt="PUP Campus">
+    </div>
+
+  </div>
+
+
+  <div class="footer">
+    COPYRIGHT &copy; 2017 POLYTECHNIC UNIVERSITY OF THE PHILIPPINES
+  </div>
+
+  <script src="WMS-LAB1.js"></script>
+</body>
+</html>
